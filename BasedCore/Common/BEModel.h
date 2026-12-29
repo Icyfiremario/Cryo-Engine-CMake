@@ -23,6 +23,9 @@ namespace BasedEngine::Common
     class BEModel
     {
     public:
+
+        // TODO: Make this the main model class.
+
         virtual ~BEModel() = default;
 
         struct Vertex
@@ -40,6 +43,7 @@ namespace BasedEngine::Common
             std::vector<Vertex> vertices;
             std::vector<uint32_t> indices;
 
+            // TODO: Make custom model loading library.
             void loadModels(const std::string& filePath);
         };
 

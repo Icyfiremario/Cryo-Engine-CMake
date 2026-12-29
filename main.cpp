@@ -20,7 +20,7 @@
 #include <cstdlib>
 #include <chrono>
 #include <sstream>
-#include <format>
+//#include <format>
 #include <filesystem>
 #include <string>
 
@@ -33,6 +33,8 @@
 
 // BasedCore
 #include "BasedCore/Managers/BEAppManager.h"
+
+// TODO: Come up with new project name.
 
 static int archiveLogs(const std::string& path);
 
@@ -48,8 +50,8 @@ int main(int argc, char** argv)
     {
         BasedEngine::Managers::BEAppManager* appManager = BasedEngine::Managers::BEAppManager::getInstance();
         PLOGI << "Creating app object.";
-        appManager->createApp();
-        //appManager->createApp(BasedEngine::OPENGL);
+        //appManager->createApp();
+        appManager->createApp(BasedEngine::OPENGL);
         //appManager->createApp(BasedEngine::DIRECTX);
         PLOGI << "Running app.";
         appManager->getApp()->run();
@@ -61,27 +63,27 @@ int main(int argc, char** argv)
     }
 
     // Generate log name for archiving
-    std::stringstream filename;
-
-    const auto now = std::chrono::system_clock::now();
-    const auto now_sec = std::chrono::system_clock::to_time_t(now);
-
-    std::tm* local_tm = std::localtime(&now_sec);
-
-    std::string date = std::format("{:%F}", now);
-    std::string time = std::format("{:02}-{:02}-{:02}", local_tm->tm_hour, local_tm->tm_min, local_tm->tm_sec);
-
-    filename << date << '-' << time;
-
-    std::filesystem::copy("./logs/latest.log", "./logs/" + filename.str() + ".log");
-
-    if (int error = archiveLogs(filename.str()); error != 0)
-    {
-        exitCode = error;
-        return exitCode;
-    }
-
-    std::filesystem::remove("./logs/" + filename.str() + ".log");
+    //std::stringstream filename;
+//
+    //const auto now = std::chrono::system_clock::now();
+    //const auto now_sec = std::chrono::system_clock::to_time_t(now);
+//
+    //std::tm* local_tm = std::localtime(&now_sec);
+//
+    //std::string date = std::format("{:%F}", now);
+    //std::string time = std::format("{:02}-{:02}-{:02}", local_tm->tm_hour, local_tm->tm_min, local_tm->tm_sec);
+//
+    //filename << date << '-' << time;
+//
+    //std::filesystem::copy("./logs/latest.log", "./logs/" + filename.str() + ".log");
+//
+    //if (int error = archiveLogs(filename.str()); error != 0)
+    //{
+    //    exitCode = error;
+    //    return exitCode;
+    //}
+//
+    //std::filesystem::remove("./logs/" + filename.str() + ".log");
 
     return exitCode;
 }

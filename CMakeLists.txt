@@ -6,7 +6,7 @@ if (WIN32)
   set(DIRECTX_AVAILABLE True)
 endif()
 
-project(BasedEngine VERSION 1.0)
+project(CryoEngine VERSION 1.0)
 
 set(CMAKE_CXX_STANDARD 23)
 set(CMAKE_CXX_STANDARD_REQUIRED True)
@@ -54,30 +54,30 @@ FetchContent_MakeAvailable(plog)
 find_package(Doxygen)
 
 # Add source to this project's executable.
-add_executable(BasedEngine main.cpp)
+add_executable(CryoEngine main.cpp)
 
-target_compile_options(BasedEngine PRIVATE -Wall $<$<CONFIG:Debug>: -g -O0> $<$<CONFIG:Release>: -O3> $<$<CONFIG:RelWithDebInfo>: -O2 -g> $<$<CONFIG:MinSizeRel>: -Os>)
+target_compile_options(CryoEngine PRIVATE -Wall $<$<CONFIG:Debug>: -g -O0> $<$<CONFIG:Release>: -O3> $<$<CONFIG:RelWithDebInfo>: -O2 -g> $<$<CONFIG:MinSizeRel>: -Os>)
 
-target_link_libraries(BasedEngine PRIVATE BasedCore BasedGL BasedVK OpenGL::GL glfw Vulkan::Vulkan glm::glm glad plog::plog libzip::zip)
+target_link_libraries(CryoEngine PRIVATE BasedCore BasedGL BasedVK OpenGL::GL glfw Vulkan::Vulkan glm::glm glad plog::plog libzip::zip)
 
 if (DIRECTX_AVAILABLE)
-  target_link_libraries(BasedEngine PRIVATE BasedDX user32 gdi32 kernel32 d3d12 dxgi dxguid d3dcompiler)
+  target_link_libraries(CryoEngine PRIVATE BasedDX user32 gdi32 kernel32 d3d12 dxgi dxguid d3dcompiler)
 endif (DIRECTX_AVAILABLE)
 
 if (MSVC)
-    add_compile_options(BasedEngine PRIVATE /MP /W4 $<$<CONFIG:Debug>: /Od /ZI>)
-    add_link_options(BasedEngine PRIVATE $<$<CONFIG:Debug>: /INCREMENTAL>)
+    add_compile_options(CryoEngine PRIVATE /MP /W4 $<$<CONFIG:Debug>: /Od /ZI>)
+    add_link_options(CryoEngine PRIVATE $<$<CONFIG:Debug>: /INCREMENTAL>)
 elseif(CMAKE_CXX_COMPILER_ID STREQUAL "GNU")
-    add_compile_options(BasedEngine PRIVATE -Wextra -Wpedantic)
+    add_compile_options(CryoEngine PRIVATE -Wextra -Wpedantic)
 elseif (CMAKE_CXX_COMPILER_ID STREQUAL "Clang")
-    add_compile_options(BasedEngine PRIVATE -Wall -Wextra -pedantic -Wextra_tokens -fcolor_diagnostics $<$<CONFIG:Debug>: -fsanitize=undefined -fsanitize=address>)
+    add_compile_options(CryoEngine PRIVATE -Wall -Wextra -pedantic -Wextra_tokens -fcolor_diagnostics $<$<CONFIG:Debug>: -fsanitize=undefined -fsanitize=address>)
 elseif (CMAKE_CXX_COMPILER_ID STREQUAL "AppleClang")
-    add_compile_options(BasedEngine PRIVATE -Wall -Wextra -pedantic -Wextra_tokens -fcolor-diagnostics $<$<CONFIG:Debug>: -fsanitize=undefined -fsanitize=address>)
+    add_compile_options(CryoEngine PRIVATE -Wall -Wextra -pedantic -Wextra_tokens -fcolor-diagnostics $<$<CONFIG:Debug>: -fsanitize=undefined -fsanitize=address>)
 else()
     message(FATAL "Unsupported compiler!")
 endif()
 
-add_dependencies(BasedEngine CompileShaders CopyModels)
+add_dependencies(CryoEngine CompileShaders CopyModels)
 
 if(DOXYGEN_FOUND)
   set(DOXYGEN_USE_MDFILE_AS_MAINPAGE "${CMAKE_SOURCE_DIR}/README.md")

@@ -25,7 +25,7 @@ namespace BasedEngine::Common
         glm::mat4 normalMatrix() const;
     };
 
-    struct PointLightComponent // More for the vulkan point light shader than for general game objects.
+    struct PointLightComponent // More for the vulkan point light shader than for general game objects. TODO: Make this BVKModel specific.
     {
         float lightIntensity { 1.f };
     };
@@ -33,6 +33,8 @@ namespace BasedEngine::Common
     class BEObject
     {
     public:
+
+        // TODO: Convert to be easily abstracted for each API.
 
         using id_t = unsigned int;
         using Map = std::unordered_map<id_t, BEObject>;

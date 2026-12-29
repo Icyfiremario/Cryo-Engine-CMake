@@ -174,3 +174,7 @@ void BVKApp::resetDeviceRenderer()
     appRenderer = nullptr;
     appRenderer = std::make_unique<BVKRenderer>(*appWindow, *deviceManager->getDevicePtr());
 }
+
+void BVKApp::createAppResources()
+{
+}
