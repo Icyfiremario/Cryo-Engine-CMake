@@ -1,6 +1,6 @@
 #include "BEObject.h"
 
-namespace BasedEngine::Common
+namespace CryoEngine::Common
 {
     glm::mat4 TransformComponent::mat4()
     {

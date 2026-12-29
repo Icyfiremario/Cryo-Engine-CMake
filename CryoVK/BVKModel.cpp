@@ -12,10 +12,10 @@ namespace std
         size_t operator()(const BVKModel::Vertex& vertex) const
         {
             size_t seed = 0;
-            BasedEngine::Utils::hashCombine(seed, vertex.position);
-            BasedEngine::Utils::hashCombine(seed, vertex.color);
-            BasedEngine::Utils::hashCombine(seed, vertex.normal);
-            BasedEngine::Utils::hashCombine(seed, vertex.uv);
+            CryoEngine::Utils::hashCombine(seed, vertex.position);
+            CryoEngine::Utils::hashCombine(seed, vertex.color);
+            CryoEngine::Utils::hashCombine(seed, vertex.normal);
+            CryoEngine::Utils::hashCombine(seed, vertex.uv);
             return seed;
         }
     };

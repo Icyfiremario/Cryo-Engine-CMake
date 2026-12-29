@@ -5,20 +5,20 @@
 #include "TinyObjLoader/tiny_obj_loader.h"
 
 template<>
-struct std::hash<BasedEngine::Common::BEModel::Vertex>
+struct std::hash<CryoEngine::Common::BEModel::Vertex>
 {
-    size_t operator()(const BasedEngine::Common::BEModel::Vertex& vertex) const noexcept
+    size_t operator()(const CryoEngine::Common::BEModel::Vertex& vertex) const noexcept
     {
         size_t seed = 0;
-        BasedEngine::Utils::hashCombine(seed, vertex.position);
-        BasedEngine::Utils::hashCombine(seed, vertex.color);
-        BasedEngine::Utils::hashCombine(seed, vertex.normal);
-        BasedEngine::Utils::hashCombine(seed, vertex.uv);
+        CryoEngine::Utils::hashCombine(seed, vertex.position);
+        CryoEngine::Utils::hashCombine(seed, vertex.color);
+        CryoEngine::Utils::hashCombine(seed, vertex.normal);
+        CryoEngine::Utils::hashCombine(seed, vertex.uv);
         return seed;
     }
 };;
 
-namespace BasedEngine::Common
+namespace CryoEngine::Common
 {
     void BEModel::Builder::loadModels(const std::string& filePath)
     {

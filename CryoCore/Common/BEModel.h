@@ -15,10 +15,10 @@
 #include <glm/glm.hpp>
 #include <glm/gtx/hash.hpp>
 
-// BasedCore
+// CryoCore
 #include "../BEUtils.h"
 
-namespace BasedEngine::Common
+namespace CryoEngine::Common
 {
     class BEModel
     {

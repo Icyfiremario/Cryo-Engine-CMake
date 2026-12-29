@@ -4,7 +4,7 @@
 // STD
 #include <functional>
 
-namespace BasedEngine
+namespace CryoEngine
 {
     namespace Utils
     {

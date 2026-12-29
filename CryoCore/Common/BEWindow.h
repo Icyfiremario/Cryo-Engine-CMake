@@ -17,7 +17,7 @@
 // Plog
 #include <plog/Log.h>
 
-namespace BasedEngine::Common
+namespace CryoEngine::Common
 {
     class BEWindow
     {

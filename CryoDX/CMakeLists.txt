@@ -1,7 +1,7 @@
 find_package(glfw3 REQUIRED)
 find_package(Vulkan REQUIRED)
 
-add_library(BasedDX
+add_library(CryoDX
         BDXWindow.cpp
         BDXWindow.h
         stdafx.h
@@ -14,5 +14,5 @@ add_library(BasedDX
         BDXMinGWFix.h
 )
 
-target_include_directories(BasedDX PRIVATE ../include)
-target_link_libraries(BasedDX PRIVATE user32 gdi32 kernel32 glfw Vulkan::Vulkan d3d12 dxgi dxguid d3dcompiler BasedCore plog::plog)
+target_include_directories(CryoDX PRIVATE ../include)
+target_link_libraries(CryoDX PRIVATE user32 gdi32 kernel32 glfw Vulkan::Vulkan d3d12 dxgi dxguid d3dcompiler CryoCore plog::plog)

@@ -8,10 +8,10 @@
 // GLM
 #include <glm/gtc/matrix_transform.hpp>
 
-// BasedCore
+// CryoCore
 #include "BEModel.h"
 
-namespace BasedEngine::Common
+namespace CryoEngine::Common
 {
     // TODO: Create ECS system for the BEObject class
 

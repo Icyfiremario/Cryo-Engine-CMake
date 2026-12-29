@@ -1,7 +1,7 @@
 find_package(Vulkan REQUIRED)
 find_package(glfw3 REQUIRED)
 
-add_library(BasedVK
+add_library(CryoVK
         BVKWindow.cpp
         BVKWindow.h
         BVKApp.cpp
@@ -31,5 +31,5 @@ add_library(BasedVK
         BVKDescriptors.h
 )
 
-target_include_directories(BasedVK PRIVATE ../include)
-target_link_libraries(BasedVK PRIVATE glfw Vulkan::Vulkan BasedCore plog::plog)
+target_include_directories(CryoVK PRIVATE ../include)
+target_link_libraries(CryoVK PRIVATE glfw Vulkan::Vulkan CryoCore plog::plog)

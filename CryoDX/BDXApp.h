@@ -4,8 +4,8 @@
 // STD
 #include <memory>
 
-// BasedCore
-#include "../BasedCore/Common/BEApp.h"
+// CryoCore
+#include "../CryoCore/Common/BEApp.h"
 
 // CryoDX
 #include "BDXWindow.h"

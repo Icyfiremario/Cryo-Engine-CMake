@@ -1,14 +1,14 @@
 #ifndef BDXWINDOW_H
 #define BDXWINDOW_H
 
-// BasedCore
-#include "../BasedCore/Common/BEWindow.h"
+// CryoCore
+#include "../CryoCore/Common/BEWindow.h"
 
 // CryoDX
 #include "stdafx.h"
 #include "BDXPipeline.h"
 
-class BDXWindow final : BasedEngine::Common::BEWindow
+class BDXWindow final : CryoEngine::Common::BEWindow
 {
 public:
 

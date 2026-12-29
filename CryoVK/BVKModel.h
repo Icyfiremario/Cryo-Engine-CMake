@@ -15,8 +15,8 @@
 #include <glm/glm.hpp>
 #include <glm/gtx/hash.hpp>
 
-// BasedCore
-#include "../BasedCore/BEUtils.h"
+// CryoCore
+#include "../CryoCore/BEUtils.h"
 
 // BasedVK
 #include "BVKDevice.h"

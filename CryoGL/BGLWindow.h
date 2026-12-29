@@ -4,10 +4,10 @@
 // OpenGL
 #include <glad/glad.h>
 
-// BasedCore
-#include "../BasedCore/Common/BEWindow.h"
+// CryoCore
+#include "../CryoCore/Common/BEWindow.h"
 
-class BGLWindow : BasedEngine::Common::BEWindow
+class BGLWindow : CryoEngine::Common::BEWindow
 {
 public:
 

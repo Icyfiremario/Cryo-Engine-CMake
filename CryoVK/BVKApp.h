@@ -4,11 +4,11 @@
 // STD
 #include <chrono>
 
-// BasedCore
-#include "../BasedCore/Common/BEApp.h"
-#include "../BasedCore/Common/BECamera.h"
+// CryoCore
+#include "../CryoCore/Common/BEApp.h"
+#include "../CryoCore/Common/BECamera.h"
 
-// BasedVK
+// CryoVK
 #include "BVKDeviceManager.h"
 #include "BVKRenderer.h"
 #include "BVKDescriptors.h"

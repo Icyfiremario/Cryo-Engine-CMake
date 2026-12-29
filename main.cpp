@@ -31,8 +31,8 @@
 #include <plog/Log.h>
 #include <plog/Initializers/RollingFileInitializer.h>
 
-// BasedCore
-#include "BasedCore/Managers/BEAppManager.h"
+// CryoCore
+#include "CryoCore/Managers/BEAppManager.h"
 
 // TODO: Come up with new project name.
 
@@ -48,11 +48,11 @@ int main(int argc, char** argv)
 
     try
     {
-        BasedEngine::Managers::BEAppManager* appManager = BasedEngine::Managers::BEAppManager::getInstance();
+        CryoEngine::Managers::BEAppManager* appManager = CryoEngine::Managers::BEAppManager::getInstance();
         PLOGI << "Creating app object.";
         //appManager->createApp();
-        appManager->createApp(BasedEngine::OPENGL);
-        //appManager->createApp(BasedEngine::DIRECTX);
+        appManager->createApp(CryoEngine::OPENGL);
+        //appManager->createApp(CryoEngine::DIRECTX);
         PLOGI << "Running app.";
         appManager->getApp()->run();
     }

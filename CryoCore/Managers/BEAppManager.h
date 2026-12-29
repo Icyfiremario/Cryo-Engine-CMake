@@ -7,15 +7,15 @@
 #include <stdexcept>
 #include <memory>
 
-// BasedCore
+// CryoCore
 #include "../BEUtils.h"
 #include "../Common/BEApp.h"
 
 // BasedVK
-#include "../../BasedVK/BVKApp.h"
+#include "../../CryoVK/BVKApp.h"
 
 // BasedGL
-#include "../../BasedGL/BGLApp.h"
+#include "../../CryoGL/BGLApp.h"
 
 #ifdef DIRECTX_AVAILABLE
 // CryoDX
@@ -23,7 +23,7 @@
 #endif
 
 
-namespace BasedEngine::Managers
+namespace CryoEngine::Managers
 {
     class BEAppManager
     {

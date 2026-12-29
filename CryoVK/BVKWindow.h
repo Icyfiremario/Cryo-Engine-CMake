@@ -7,11 +7,11 @@
 // Plog
 #include <plog/Log.h>
 
-// BasedCore
-#include "../BasedCore/Common/BEWindow.h"
+// CryoCore
+#include "../CryoCore/Common/BEWindow.h"
 
 
-class BVKWindow final : BasedEngine::Common::BEWindow
+class BVKWindow final : CryoEngine::Common::BEWindow
 {
 public:
 

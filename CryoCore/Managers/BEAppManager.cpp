@@ -1,9 +1,9 @@
 #include "BEAppManager.h"
 
-BasedEngine::Managers::BEAppManager* BasedEngine::Managers::BEAppManager::instance = nullptr;
-std::mutex BasedEngine::Managers::BEAppManager::mtx;
+CryoEngine::Managers::BEAppManager* CryoEngine::Managers::BEAppManager::instance = nullptr;
+std::mutex CryoEngine::Managers::BEAppManager::mtx;
 
-BasedEngine::Managers::BEAppManager* BasedEngine::Managers::BEAppManager::getInstance()
+CryoEngine::Managers::BEAppManager* CryoEngine::Managers::BEAppManager::getInstance()
 {
     if (instance == nullptr)
     {
@@ -17,14 +17,14 @@ BasedEngine::Managers::BEAppManager* BasedEngine::Managers::BEAppManager::getIns
     return instance;
 }
 
-BEApp* BasedEngine::Managers::BEAppManager::createApp()
+BEApp* CryoEngine::Managers::BEAppManager::createApp()
 {
     app = std::make_unique<BVKApp>(800, 600, "Vulkan App");
     PLOGI << "Created Vulkan app.";
     return app.get();
 }
 
-BEApp* BasedEngine::Managers::BEAppManager::createApp(const API api)
+BEApp* CryoEngine::Managers::BEAppManager::createApp(const API api)
 {
     switch (api)
     {
@@ -56,14 +56,14 @@ BEApp* BasedEngine::Managers::BEAppManager::createApp(const API api)
     return app.get();
 }
 
-BEApp* BasedEngine::Managers::BEAppManager::createApp(int w, int h, const std::string& title)
+BEApp* CryoEngine::Managers::BEAppManager::createApp(int w, int h, const std::string& title)
 {
     app = std::make_unique<BVKApp>(w, h, title.c_str());
     PLOGI << "Created Vulkan app.";
     return app.get();
 }
 
-BEApp* BasedEngine::Managers::BEAppManager::createApp(int w, int h, const std::string& title, const API api)
+BEApp* CryoEngine::Managers::BEAppManager::createApp(int w, int h, const std::string& title, const API api)
 {
     switch (api)
     {
@@ -95,7 +95,7 @@ BEApp* BasedEngine::Managers::BEAppManager::createApp(int w, int h, const std::s
     return app.get();
 }
 
-BasedEngine::Managers::BEAppManager::~BEAppManager()
+CryoEngine::Managers::BEAppManager::~BEAppManager()
 {
     app.reset();
 }
