@@ -1,7 +1,7 @@
 #ifndef BDXPIPELINE_H
 #define BDXPIPELINE_H
 
-// BasedDX
+// CryoDX
 #include "stdafx.h"
 #include "BDXHelper.h"
 

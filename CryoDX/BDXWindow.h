@@ -4,7 +4,7 @@
 // BasedCore
 #include "../BasedCore/Common/BEWindow.h"
 
-// BasedDX
+// CryoDX
 #include "stdafx.h"
 #include "BDXPipeline.h"
 

@@ -4,7 +4,7 @@
 // STD
 #include <stdexcept>
 
-// BasedDX
+// CryoDX
 #include "stdafx.h"
 
 using Microsoft::WRL::ComPtr;

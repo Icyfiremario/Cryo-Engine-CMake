@@ -7,7 +7,7 @@
 // BasedCore
 #include "../BasedCore/Common/BEApp.h"
 
-// BasedDX
+// CryoDX
 #include "BDXWindow.h"
 
 

@@ -18,7 +18,7 @@
 #include "../../BasedGL/BGLApp.h"
 
 #ifdef DIRECTX_AVAILABLE
-// BasedDX
+// CryoDX
 #include "../../BasedDX/BDXApp.h"
 #endif
 
