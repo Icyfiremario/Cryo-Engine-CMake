@@ -12,7 +12,7 @@
 #include <glm/glm.hpp>
 #include <glm/gtc/constants.hpp>
 
-// BasedVK
+// CryoVK
 #include "BVKDevice.h"
 #include "BVKPipeline.h"
 #include "BVKFrameInfo.h"

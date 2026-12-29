@@ -7,7 +7,7 @@
 #include <vector>
 #include <cassert>
 
-// BasedVK
+// CryoVK
 #include "BVKDevice.h"
 
 class BVKDescriptorSetLayout

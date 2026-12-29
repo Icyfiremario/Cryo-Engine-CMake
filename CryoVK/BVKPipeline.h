@@ -9,7 +9,7 @@
 #include <stdexcept>
 #include <cassert>
 
-// BasedVK
+// CryoVK
 #include "BVKDevice.h"
 #include "BVKModel.h"
 

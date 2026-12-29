@@ -2,7 +2,7 @@
 
 BDXApp::BDXApp()
 {
-    appWindow = std::make_unique<BDXWindow>(800, 600, "Based DirectX");
+    appWindow = std::make_unique<BDXWindow>(800, 600, "Cryo DirectX");
 }
 
 BDXApp::BDXApp(int width, int height, const char* title)

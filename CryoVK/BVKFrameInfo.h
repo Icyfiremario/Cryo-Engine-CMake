@@ -4,7 +4,7 @@
 // Vulkan
 #include <vulkan/vulkan.h>
 
-// BasedVK
+// CryoVK
 #include "BVKObject.h"
 
 struct FrameInfo

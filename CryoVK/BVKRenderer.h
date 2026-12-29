@@ -7,7 +7,7 @@
 #include <memory>
 #include <iostream>
 
-// BasedVK
+// CryoVK
 #include "BVKWindow.h"
 #include "BVKDevice.h"
 #include "BVKSwapChain.h"

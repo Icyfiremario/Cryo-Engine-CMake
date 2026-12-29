@@ -12,7 +12,7 @@
 // Vulkan
 #include <vulkan/vulkan.h>
 
-// BasedVK
+// CryoVK
 #include "BVKDevice.h"
 
 class BVKSwapChain

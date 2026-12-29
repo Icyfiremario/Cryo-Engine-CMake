@@ -7,7 +7,7 @@
 // CryoCore
 #include "../CryoCore/Common/BEApp.h"
 
-// BasedGL
+// CryoGL
 #include "BGLWindow.h"
 #include "BGLShader.h"
 

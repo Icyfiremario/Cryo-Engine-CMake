@@ -5,7 +5,7 @@
 #include <cassert>
 #include <cstring>
 
-// BasedVK
+// CryoVK
 #include "BVKDevice.h"
 
 class BVKBuffer

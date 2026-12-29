@@ -2,7 +2,7 @@
 
 BVKApp::BVKApp()
 {
-    appWindow = std::make_unique<BVKWindow>(800, 600, "Based Vulkan");
+    appWindow = std::make_unique<BVKWindow>(800, 600, "Cryo Vulkan");
     deviceManager = std::make_unique<BVKDeviceManager>(*appWindow);
 
     resetDeviceRenderer();

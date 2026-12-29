@@ -18,7 +18,7 @@
 // Plog
 #include <plog/Log.h>
 
-// BasedVK
+// CryoVK
 #include "BVKDevice.h"
 #include "BVKWindow.h"
 

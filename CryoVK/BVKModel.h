@@ -18,7 +18,7 @@
 // CryoCore
 #include "../CryoCore/BEUtils.h"
 
-// BasedVK
+// CryoVK
 #include "BVKDevice.h"
 #include "BVKBuffer.h"
 

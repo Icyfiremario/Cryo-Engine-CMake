@@ -8,7 +8,7 @@
 // GLM
 #include <glm/gtc/matrix_transform.hpp>
 
-// BasedVK
+// CryoVK
 #include "BVKModel.h"
 
 struct TransformComponent

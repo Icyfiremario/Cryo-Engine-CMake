@@ -11,15 +11,15 @@
 #include "../BEUtils.h"
 #include "../Common/BEApp.h"
 
-// BasedVK
+// CryoVK
 #include "../../CryoVK/BVKApp.h"
 
-// BasedGL
+// CryoGL
 #include "../../CryoGL/BGLApp.h"
 
 #ifdef DIRECTX_AVAILABLE
 // CryoDX
-#include "../../BasedDX/BDXApp.h"
+#include "../../CryoDX/BDXApp.h"
 #endif
 
 
@@ -36,11 +36,11 @@ namespace CryoEngine::Managers
 
 
         BEApp* createApp();
-        /// @brief Creates a Based Engine app with the specified API using the default window width, height, and title.
+        /// @brief Creates a Cryo Engine app with the specified API using the default window width, height, and title.
         BEApp* createApp(API api);
-        /// @brief Creates a Vulkan Based Engine app with the specified width, height, and title.
+        /// @brief Creates a Vulkan Cryo Engine app with the specified width, height, and title.
         BEApp* createApp(int w, int h, const std::string& title);
-        ///// @brief Creates a Based Engine app using the specified values.
+        ///// @brief Creates a Cryo Engine app using the specified values.
         BEApp* createApp(int w, int h, const std::string& title, API api);
 
         [[nodiscard]] BEApp* getApp() const { return app.get(); }

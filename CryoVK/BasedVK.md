@@ -1,8 +1,8 @@
-# BasedVK
+# CryoVK
 
 ## About
 
-BasedVK is the Vulkan implementation for Based Engine. It is based on the series of vulkan tutorials by Brendan Galea [^1].
+CryoVK is the Vulkan implementation for Cryo Engine. It is based on the series of vulkan tutorials by Brendan Galea [^1].
 
 ## TODO
 
