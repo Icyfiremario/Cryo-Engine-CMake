@@ -50,6 +50,14 @@ FetchContent_Declare(
 )
 FetchContent_MakeAvailable(plog)
 
+FetchContent_Declare(
+        Freezer
+        GIT_REPOSITORY https://github.com/Icyfiremario/Freezer
+        GIT_TAG        nightly
+        GIT_SHALLOW    true
+)
+FetchContent_MakeAvailable(Freezer)
+
 # Extras
 find_package(Doxygen)
 
@@ -58,7 +66,7 @@ add_executable(CryoEngine main.cpp)
 
 target_compile_options(CryoEngine PRIVATE -Wall $<$<CONFIG:Debug>: -g -O0> $<$<CONFIG:Release>: -O3> $<$<CONFIG:RelWithDebInfo>: -O2 -g> $<$<CONFIG:MinSizeRel>: -Os>)
 
-target_link_libraries(CryoEngine PRIVATE CryoCore CryoGL CryoVK OpenGL::GL glfw Vulkan::Vulkan glm::glm glad plog::plog libzip::zip)
+target_link_libraries(CryoEngine PRIVATE CryoCore CryoGL CryoVK OpenGL::GL glfw Vulkan::Vulkan glm::glm glad plog::plog libzip::zip Freezer::Freezer)
 
 if (DIRECTX_AVAILABLE)
   target_link_libraries(CryoEngine PRIVATE CryoDX user32 gdi32 kernel32 d3d12 dxgi dxguid d3dcompiler)
