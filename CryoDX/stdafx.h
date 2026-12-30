@@ -24,7 +24,7 @@
 #include <plog/Log.h>
 
 // Local
-#include "BDXMinGWFix.h"
+#include "CDXMinGWFix.h"
 
 
 #endif // STDAFX_H

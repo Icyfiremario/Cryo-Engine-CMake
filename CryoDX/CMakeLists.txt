@@ -2,16 +2,16 @@ find_package(glfw3 REQUIRED)
 find_package(Vulkan REQUIRED)
 
 add_library(CryoDX
-        BDXWindow.cpp
-        BDXWindow.h
+        CDXWindow.cpp
+        CDXWindow.h
         stdafx.h
         stdafx.cpp
-        BDXApp.cpp
-        BDXApp.h
-        BDXPipeline.cpp
-        BDXPipeline.h
-        BDXHelper.h
-        BDXMinGWFix.h
+        CDXApp.cpp
+        CDXApp.h
+        CDXPipeline.cpp
+        CDXPipeline.h
+        CDXHelper.h
+        CDXMinGWFix.h
 )
 
 target_include_directories(CryoDX PRIVATE ../include)

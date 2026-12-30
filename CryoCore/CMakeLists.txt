@@ -4,19 +4,19 @@ find_package(OpenGL REQUIRED)
 #find_package(GLEW REQUIRED)
 
 add_library(CryoCore
-        Common/BEWindow.cpp
-        Common/BEWindow.h
-        Common/BEModel.cpp
-        Common/BEModel.h
-        BEUtils.h
-        Common/BEObject.cpp
-        Common/BEObject.h
-        Managers/BEAppManager.cpp
-        Managers/BEAppManager.h
-        Common/BEApp.cpp
-        Common/BEApp.h
-        Common/BECamera.cpp
-        Common/BECamera.h
+        Common/CEWindow.cpp
+        Common/CEWindow.h
+        Common/CEModel.cpp
+        Common/CEModel.h
+        CEUtils.h
+        Common/CEObject.cpp
+        Common/CEObject.h
+        Managers/CEAppManager.cpp
+        Managers/CEAppManager.h
+        Common/CEApp.cpp
+        Common/CEApp.h
+        Common/CECamera.cpp
+        Common/CECamera.h
 )
 
 target_include_directories(CryoCore PRIVATE ../include)
