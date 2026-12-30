@@ -53,7 +53,7 @@ FetchContent_MakeAvailable(plog)
 FetchContent_Declare(
         Freezer
         GIT_REPOSITORY https://github.com/Icyfiremario/Freezer
-        GIT_TAG        nightly
+        GIT_TAG        bleeding
         GIT_SHALLOW    true
 )
 FetchContent_MakeAvailable(Freezer)

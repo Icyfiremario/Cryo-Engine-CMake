@@ -1,4 +1,5 @@
 ﻿// Check OS
+#include "CryoCore/Common/CEModel.h"
 #ifdef __unix__
 #ifndef UNIX
 #define UNIX
@@ -48,6 +49,8 @@ int main(int argc, char** argv)
 
     try
     {
+        CryoEngine::Common::CEModel model(OBJ_MODEL("cube"));
+
         CryoEngine::Managers::CEAppManager* appManager = CryoEngine::Managers::CEAppManager::getInstance();
         PLOGI << "Creating app object.";
         appManager->createApp();

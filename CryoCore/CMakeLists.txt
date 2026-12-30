@@ -20,7 +20,7 @@ add_library(CryoCore
 )
 
 target_include_directories(CryoCore PRIVATE ../include)
-target_link_libraries(CryoCore PRIVATE glfw Vulkan::Vulkan glad OpenGL::GL plog::plog)
+target_link_libraries(CryoCore PRIVATE glfw Vulkan::Vulkan glad OpenGL::GL plog::plog Freezer::Freezer)
 
 if (DIRECTX_AVAILABLE)
     target_link_libraries(CryoCore PRIVATE d3d12 dxgi d3dcompiler)

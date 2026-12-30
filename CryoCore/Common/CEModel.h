@@ -15,42 +15,31 @@
 #include <glm/glm.hpp>
 #include <glm/gtx/hash.hpp>
 
+// Plog
+#include <plog/Log.h>
+
+// Freezer
+#include <freezer/freezer.h>
+
 // CryoCore
 #include "../CEUtils.h"
+
+// Macros
+/// @brief Creates path string for a given model name
+#define OBJ_MODEL(x) ("3D_Models/" x ".wobj")
+#define MODEL(x) ("3D_Models/" x)
+
 
 namespace CryoEngine::Common
 {
     class CEModel
     {
     public:
-
-        // TODO: Make this the main model class.
-
-        virtual ~CEModel() = default;
-
-        struct Vertex
-        {
-            glm::vec3 position {};
-            glm::vec3 color {};
-            glm::vec3 normal {};
-            glm::vec2 uv {};
-
-            bool operator==(const Vertex& other) const { return position == other.position && color == other.color && normal == other.normal && uv == other.uv; }
-        };
-
-        struct Builder
-        {
-            std::vector<Vertex> vertices;
-            std::vector<uint32_t> indices;
-
-            // TODO: Make custom model loading library.
-            void loadModels(const std::string& filePath);
-        };
+        CEModel(const char* path);
 
     private:
 
-        virtual void createVertexBuffer(const std::vector<Vertex>& vertices);
-        virtual void createIndexBuffer(const std::vector<uint32_t>& indices);
+        freezer::model model;
     };
 
 }
